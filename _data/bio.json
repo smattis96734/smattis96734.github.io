@@ -1,10 +1,10 @@
 {
   "basics": {
-    "name": "Molly Maluhia",
+    "name": "Samuel Mattis",
     "label": "Student",
-    "picture": "https://github.com/kambergjohnson.png",
-    "email": "molly@hawaii.edu",
-    "phone": "808-333-4444",
+    "picture": "https://mail.google.com/mail/u/0/?ui=2&ik=bd10cbb793&attid=0.1&permmsgid=msg-f:1884987666745400265&th=1a28d24bba5a1bc9&view=fimg&fur=ip&permmsgid=msg-f:1884987666745400265&sz=s0-l75-ft&attbid=ANGjdJ-ZNa2oaXLBpgAfg-XiRRTmzpSBqIJFo0sEVT_D_14VZrGfWqBXd_x9Y9HprpeOuz7x8BrkENb6lwRnYC1yZYQjutERWrlR_ENmz59lXUt20-JJBLDsoW0XCv0&disp=emb&realattid=DF3AF964-7EA7-446A-81BC-C399F599333E&zw",
+    "email": "smattis@hawaii.edu",
+    "phone": "808-600-9479",
     "website": "https://mmaluhia.github.io",
     "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2024.",
     "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
@@ -16,9 +16,8 @@
     ]
   },
   "interests": [
-    { "name": "Interactive media" },
-    { "name": "Neuromorphic Computing" },
-    { "name": "Quantum Computing" },
+    { "name": "Software Development" },
+    { "name": "Cyber Security" },
     { "name": "Robotics" },
     { "name": "3D Graphics" }
   ],
@@ -34,10 +33,10 @@
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science (expected Spring, 2018)",
+      "institution": "University of Hawaii, Manoa, HI",
+      "area": "Computer Science (expected Spring, 2029)",
       "studyType": "B.S.",
-      "startDate": "2013-09-01",
+      "startDate": "2026-08-01",
       "endDate": "Present",
       "courses": [
       ]
