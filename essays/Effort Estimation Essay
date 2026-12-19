@@ -1,0 +1,81 @@
+---
+layout: essay
+type: essay
+title: "Reflecting on Effort Estimation in Software Engineering"
+date: 2026-12-18
+published: true
+labels:
+  - Software Engineering
+  - Project Management
+  - Effort Estimation
+  - ICS 314
+---
+
+# Reflecting on Effort Estimation in Software Engineering
+
+## Introduction
+
+Effort estimation is an important part of software engineering because
+it helps developers plan how much time and work will be required to
+complete a project. Throughout ICS 314, my team and I worked on
+developing Manoa Carpool, an application intended to help University
+of Hawaii students find rides to campus. As part of this project,
+we were required to estimate and track the amount of effort spent
+on different issues using our GitHub project board.
+
+Although effort estimation was somewhat helpful, I learned that
+estimating how long a programming task will take is not always
+straightforward. My experience also showed me that having clearly
+defined issues is just as important as estimating the time required
+to complete them.
+
+## Making Effort Estimates
+
+When making my effort estimates, I primarily relied on my previous
+programming experiences. Since I had worked on programming assignments
+and web development projects before, I had a general understanding
+of how much effort certain tasks might require.
+
+For example, if an issue involved something I had already worked
+with in a previous assignment, I could use that experience to
+estimate how much effort it would take. However, when an issue
+involved something unfamiliar, estimating the time became more
+difficult.
+
+I did not have a perfect method for estimating effort. Most of my
+estimates were based on how difficult I expected the task to be
+and how much experience I had with similar work.
+
+Looking back, I believe previous experience was a reasonable
+starting point, but it did not always account for unexpected
+problems that could occur during development.
+
+## Were Effort Estimates Helpful?
+
+Overall, I found effort estimation to be somewhat helpful.
+Having estimates gave our team a general idea of how much work
+was involved in completing different parts of the project.
+
+However, I also noticed that estimates were not always accurate.
+A task that appeared simple could become more complicated than
+expected, while another task might require less effort than
+originally estimated.
+
+One issue I noticed during the project was that some tasks
+were not clearly defined. This made it difficult to determine
+whether certain issues were necessary or how much effort
+should actually be spent on them.
+
+Even though the estimates were not always accurate, I still
+believe they provided some value by encouraging us to think
+about the amount of work involved before beginning development.
+
+## Tracking Actual Effort
+
+Tracking actual effort was useful because it allowed us to
+compare our original estimates with the work that was actually
+completed.
+
+One thing I learned was that estimating effort and tracking
+effort are two different challenges. While an estimate is based
+on what I expect to happen, actual effort depends
